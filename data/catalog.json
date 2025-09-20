@@ -1,0 +1,2427 @@
+{
+  "rte": [
+    {
+      "type": "rte",
+      "name": "0% Greek yogurt, plain 32 oz",
+      "package": "32 oz tub",
+      "portion": "1 cup",
+      "macros": {
+        "P": 23,
+        "C": 9,
+        "F": 0,
+        "K": 140
+      },
+      "price": 5.49,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "0% Greek yogurt, plain 32 oz"
+    },
+    {
+      "type": "rte",
+      "name": "Greek yogurt cups 0%",
+      "package": "5.3 oz cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 15,
+        "C": 6,
+        "F": 0,
+        "K": 90
+      },
+      "price": 1.29,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "Greek yogurt cups 0%"
+    },
+    {
+      "type": "rte",
+      "name": "Cottage cheese 2%",
+      "package": "16 oz tub",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 14,
+        "C": 5,
+        "F": 4,
+        "K": 110
+      },
+      "price": 3.49,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Cottage cheese 2%"
+    },
+    {
+      "type": "rte",
+      "name": "Fairlife ultra-filtered milk",
+      "package": "52 oz",
+      "portion": "12 fl oz",
+      "macros": {
+        "P": 13,
+        "C": 6,
+        "F": 2,
+        "K": 120
+      },
+      "price": 4.99,
+      "aisle": "Beverages",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Fairlife ultra-filtered milk"
+    },
+    {
+      "type": "rte",
+      "name": "Egg white bites (frozen)",
+      "package": "2 bites",
+      "portion": "2 bites",
+      "macros": {
+        "P": 13,
+        "C": 9,
+        "F": 7,
+        "K": 150
+      },
+      "price": 4.29,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Egg white bites (frozen)"
+    },
+    {
+      "type": "rte",
+      "name": "Pre-cooked chicken breast strips",
+      "package": "16 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 25,
+        "C": 1,
+        "F": 2,
+        "K": 130
+      },
+      "price": 7.99,
+      "aisle": "Meat/Seafood",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Pre-cooked chicken breast strips"
+    },
+    {
+      "type": "rte",
+      "name": "Rotisserie chicken",
+      "package": "whole",
+      "portion": "6 oz",
+      "macros": {
+        "P": 45,
+        "C": 0,
+        "F": 12,
+        "K": 330
+      },
+      "price": 7.99,
+      "aisle": "Deli",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Rotisserie chicken"
+    },
+    {
+      "type": "rte",
+      "name": "Tuna packets (in water)",
+      "package": "2.6 oz",
+      "portion": "1 pouch",
+      "macros": {
+        "P": 17,
+        "C": 0,
+        "F": 1,
+        "K": 80
+      },
+      "price": 1.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Tuna packets (in water)"
+    },
+    {
+      "type": "rte",
+      "name": "Salmon smoked, wild",
+      "package": "8 oz",
+      "portion": "2 oz",
+      "macros": {
+        "P": 13,
+        "C": 0,
+        "F": 4,
+        "K": 90
+      },
+      "price": 5.99,
+      "aisle": "Deli",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Salmon smoked, wild"
+    },
+    {
+      "type": "rte",
+      "name": "Deli turkey, low-sodium",
+      "package": "1 lb",
+      "portion": "3 oz",
+      "macros": {
+        "P": 16,
+        "C": 2,
+        "F": 1,
+        "K": 90
+      },
+      "price": 6.99,
+      "aisle": "Deli",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Deli turkey, low-sodium"
+    },
+    {
+      "type": "rte",
+      "name": "Jerky, beef",
+      "package": "3 oz",
+      "portion": "1 oz",
+      "macros": {
+        "P": 10,
+        "C": 6,
+        "F": 7,
+        "K": 120
+      },
+      "price": 5.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Jerky, beef"
+    },
+    {
+      "type": "rte",
+      "name": "Protein oatmeal cup",
+      "package": "1 cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 20,
+        "C": 35,
+        "F": 6,
+        "K": 300
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Protein oatmeal cup"
+    },
+    {
+      "type": "rte",
+      "name": "Protein granola",
+      "package": "11 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 10,
+        "C": 30,
+        "F": 5,
+        "K": 240
+      },
+      "price": 4.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Protein granola"
+    },
+    {
+      "type": "rte",
+      "name": "High-fiber wraps (8\")",
+      "package": "pack of 8",
+      "portion": "1 wrap",
+      "macros": {
+        "P": 7,
+        "C": 18,
+        "F": 2,
+        "K": 110
+      },
+      "price": 3.99,
+      "aisle": "Bakery",
+      "tags": [
+        "gluten_free?",
+        "Mixed"
+      ],
+      "insta_query": "High-fiber wraps (8\")"
+    },
+    {
+      "type": "rte",
+      "name": "Microwavable jasmine rice cups",
+      "package": "2 cups",
+      "portion": "1 cup",
+      "macros": {
+        "P": 4,
+        "C": 44,
+        "F": 0.5,
+        "K": 200
+      },
+      "price": 2.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "Mixed"
+      ],
+      "insta_query": "Microwavable jasmine rice cups"
+    },
+    {
+      "type": "rte",
+      "name": "Steam-in-bag broccoli",
+      "package": "12 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 3,
+        "C": 6,
+        "F": 0,
+        "K": 35
+      },
+      "price": 1.69,
+      "aisle": "Produce",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Steam-in-bag broccoli"
+    },
+    {
+      "type": "rte",
+      "name": "Steam-in-bag green beans",
+      "package": "12 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 2,
+        "C": 7,
+        "F": 0,
+        "K": 35
+      },
+      "price": 1.79,
+      "aisle": "Produce",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Steam-in-bag green beans"
+    },
+    {
+      "type": "rte",
+      "name": "Mixed salad kit, light dressing",
+      "package": "1 kit",
+      "portion": "2 cups",
+      "macros": {
+        "P": 5,
+        "C": 14,
+        "F": 6,
+        "K": 150
+      },
+      "price": 4.99,
+      "aisle": "Produce",
+      "tags": [
+        "mediterranean",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Mixed salad kit, light dressing"
+    },
+    {
+      "type": "rte",
+      "name": "Shishito peppers",
+      "package": "8 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 1,
+        "C": 5,
+        "F": 0,
+        "K": 25
+      },
+      "price": 2.49,
+      "aisle": "Produce",
+      "tags": [
+        "low_carb",
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Shishito peppers"
+    },
+    {
+      "type": "rte",
+      "name": "Guacamole mini cups",
+      "package": "6 cups",
+      "portion": "1 mini cup",
+      "macros": {
+        "P": 2,
+        "C": 3,
+        "F": 7,
+        "K": 80
+      },
+      "price": 5.99,
+      "aisle": "Produce",
+      "tags": [
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Guacamole mini cups"
+    },
+    {
+      "type": "rte",
+      "name": "Hummus singles",
+      "package": "6 cups",
+      "portion": "1 mini cup",
+      "macros": {
+        "P": 4,
+        "C": 8,
+        "F": 5,
+        "K": 90
+      },
+      "price": 4.49,
+      "aisle": "Deli",
+      "tags": [
+        "mediterranean",
+        "vegetarian",
+        "Mixed"
+      ],
+      "insta_query": "Hummus singles"
+    },
+    {
+      "type": "rte",
+      "name": "Baby carrots",
+      "package": "1 lb",
+      "portion": "85 g",
+      "macros": {
+        "P": 1,
+        "C": 8,
+        "F": 0,
+        "K": 35
+      },
+      "price": 1.49,
+      "aisle": "Produce",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Baby carrots"
+    },
+    {
+      "type": "rte",
+      "name": "Apple slices bag",
+      "package": "20 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 0,
+        "C": 15,
+        "F": 0,
+        "K": 60
+      },
+      "price": 3.49,
+      "aisle": "Produce",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Apple slices bag"
+    },
+    {
+      "type": "rte",
+      "name": "Bananas",
+      "package": "1 bunch",
+      "portion": "1 medium",
+      "macros": {
+        "P": 1,
+        "C": 27,
+        "F": 0,
+        "K": 105
+      },
+      "price": 1.29,
+      "aisle": "Produce",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Bananas"
+    },
+    {
+      "type": "rte",
+      "name": "Frozen ahi tuna steaks",
+      "package": "12 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 24,
+        "C": 0,
+        "F": 1,
+        "K": 120
+      },
+      "price": 8.99,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "asian",
+        "Mixed"
+      ],
+      "insta_query": "Frozen ahi tuna steaks"
+    },
+    {
+      "type": "rte",
+      "name": "Frozen salmon fillets",
+      "package": "16 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 23,
+        "C": 0,
+        "F": 8,
+        "K": 180
+      },
+      "price": 9.99,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Frozen salmon fillets"
+    },
+    {
+      "type": "rte",
+      "name": "Shrimp, cooked frozen",
+      "package": "12 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 23,
+        "C": 1,
+        "F": 1,
+        "K": 110
+      },
+      "price": 7.99,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Shrimp, cooked frozen"
+    },
+    {
+      "type": "rte",
+      "name": "Turkey meatballs, lean",
+      "package": "16 oz",
+      "portion": "4 meatballs",
+      "macros": {
+        "P": 18,
+        "C": 8,
+        "F": 6,
+        "K": 180
+      },
+      "price": 6.49,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "Turkey meatballs, lean"
+    },
+    {
+      "type": "rte",
+      "name": "Chicken sausage, pre-cooked",
+      "package": "12 oz",
+      "portion": "1 link",
+      "macros": {
+        "P": 14,
+        "C": 2,
+        "F": 9,
+        "K": 160
+      },
+      "price": 5.49,
+      "aisle": "Meat/Seafood",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Chicken sausage, pre-cooked"
+    },
+    {
+      "type": "rte",
+      "name": "Protein ice cream pint",
+      "package": "1 pint",
+      "portion": "2/3 cup",
+      "macros": {
+        "P": 20,
+        "C": 24,
+        "F": 6,
+        "K": 280
+      },
+      "price": 4.99,
+      "aisle": "Frozen",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Protein ice cream pint"
+    },
+    {
+      "type": "rte",
+      "name": "Protein bar (low sugar)",
+      "package": "1 bar",
+      "portion": "1 bar",
+      "macros": {
+        "P": 20,
+        "C": 22,
+        "F": 7,
+        "K": 220
+      },
+      "price": 1.79,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Protein bar (low sugar)"
+    },
+    {
+      "type": "rte",
+      "name": "Protein shake RTD (Fairlife Core)",
+      "package": "11 fl oz",
+      "portion": "1 bottle",
+      "macros": {
+        "P": 26,
+        "C": 6,
+        "F": 2,
+        "K": 150
+      },
+      "price": 2.79,
+      "aisle": "Beverages",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Protein shake RTD (Fairlife Core)"
+    },
+    {
+      "type": "rte",
+      "name": "Canned black beans",
+      "package": "15 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 7,
+        "C": 20,
+        "F": 0,
+        "K": 120
+      },
+      "price": 1.19,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Canned black beans"
+    },
+    {
+      "type": "rte",
+      "name": "Canned chickpeas",
+      "package": "15 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 7,
+        "C": 18,
+        "F": 2,
+        "K": 120
+      },
+      "price": 1.19,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Canned chickpeas"
+    },
+    {
+      "type": "rte",
+      "name": "Lentils precooked pouch",
+      "package": "8.8 oz",
+      "portion": "1/2 pouch",
+      "macros": {
+        "P": 12,
+        "C": 36,
+        "F": 0.5,
+        "K": 220
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Lentils precooked pouch"
+    },
+    {
+      "type": "rte",
+      "name": "Quinoa microwavable cup",
+      "package": "2 cups",
+      "portion": "1 cup",
+      "macros": {
+        "P": 8,
+        "C": 39,
+        "F": 3,
+        "K": 230
+      },
+      "price": 2.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Quinoa microwavable cup"
+    },
+    {
+      "type": "rte",
+      "name": "Brown rice microwavable cup",
+      "package": "2 cups",
+      "portion": "1 cup",
+      "macros": {
+        "P": 5,
+        "C": 45,
+        "F": 1,
+        "K": 210
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Brown rice microwavable cup"
+    },
+    {
+      "type": "rte",
+      "name": "Cauliflower rice, frozen",
+      "package": "12 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 2,
+        "C": 5,
+        "F": 0,
+        "K": 25
+      },
+      "price": 2.49,
+      "aisle": "Frozen",
+      "tags": [
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Cauliflower rice, frozen"
+    },
+    {
+      "type": "rte",
+      "name": "Zoodles (spiralized zucchini)",
+      "package": "12 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 2,
+        "C": 5,
+        "F": 0,
+        "K": 30
+      },
+      "price": 3.49,
+      "aisle": "Produce",
+      "tags": [
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Zoodles (spiralized zucchini)"
+    },
+    {
+      "type": "rte",
+      "name": "Eggs, large",
+      "package": "1 dozen",
+      "portion": "2 eggs",
+      "macros": {
+        "P": 12,
+        "C": 1,
+        "F": 10,
+        "K": 150
+      },
+      "price": 2.49,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Eggs, large"
+    },
+    {
+      "type": "rte",
+      "name": "Egg whites carton",
+      "package": "16 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 13,
+        "C": 1,
+        "F": 0,
+        "K": 65
+      },
+      "price": 3.29,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Egg whites carton"
+    },
+    {
+      "type": "rte",
+      "name": "Smoked turkey slices",
+      "package": "9 oz",
+      "portion": "3 oz",
+      "macros": {
+        "P": 16,
+        "C": 2,
+        "F": 1,
+        "K": 90
+      },
+      "price": 4.49,
+      "aisle": "Deli",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "Smoked turkey slices"
+    },
+    {
+      "type": "rte",
+      "name": "Light string cheese",
+      "package": "12 ct",
+      "portion": "1 stick",
+      "macros": {
+        "P": 7,
+        "C": 1,
+        "F": 2.5,
+        "K": 60
+      },
+      "price": 4.99,
+      "aisle": "Dairy",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "Light string cheese"
+    },
+    {
+      "type": "rte",
+      "name": "Baby spinach clamshell",
+      "package": "10 oz",
+      "portion": "2 cups",
+      "macros": {
+        "P": 2,
+        "C": 2,
+        "F": 0,
+        "K": 20
+      },
+      "price": 2.99,
+      "aisle": "Produce",
+      "tags": [
+        "mediterranean",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Baby spinach clamshell"
+    },
+    {
+      "type": "rte",
+      "name": "Mixed berries, frozen",
+      "package": "16 oz",
+      "portion": "1 cup",
+      "macros": {
+        "P": 1,
+        "C": 21,
+        "F": 0.5,
+        "K": 80
+      },
+      "price": 3.99,
+      "aisle": "Frozen",
+      "tags": [
+        "vegetarian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Mixed berries, frozen"
+    },
+    {
+      "type": "rte",
+      "name": "Avocado",
+      "package": "each",
+      "portion": "1/2 fruit",
+      "macros": {
+        "P": 2,
+        "C": 6,
+        "F": 10,
+        "K": 120
+      },
+      "price": 1.69,
+      "aisle": "Produce",
+      "tags": [
+        "mediterranean",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Avocado"
+    },
+    {
+      "type": "rte",
+      "name": "Salsa, jar",
+      "package": "16 oz",
+      "portion": "2 tbsp",
+      "macros": {
+        "P": 0,
+        "C": 2,
+        "F": 0,
+        "K": 10
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "mexican",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Salsa, jar"
+    },
+    {
+      "type": "rte",
+      "name": "Light tortillas high protein",
+      "package": "8 ct",
+      "portion": "1 tortilla",
+      "macros": {
+        "P": 12,
+        "C": 16,
+        "F": 4,
+        "K": 160
+      },
+      "price": 4.49,
+      "aisle": "Bakery",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Light tortillas high protein"
+    },
+    {
+      "type": "rte",
+      "name": "Kimchi, jar",
+      "package": "16 oz",
+      "portion": "1/2 cup",
+      "macros": {
+        "P": 1,
+        "C": 4,
+        "F": 0,
+        "K": 15
+      },
+      "price": 4.49,
+      "aisle": "Deli",
+      "tags": [
+        "asian",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Kimchi, jar"
+    },
+    {
+      "type": "rte",
+      "name": "Tofu extra-firm",
+      "package": "14 oz",
+      "portion": "4 oz",
+      "macros": {
+        "P": 11,
+        "C": 2,
+        "F": 6,
+        "K": 120
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "vegetarian",
+        "asian",
+        "Mixed"
+      ],
+      "insta_query": "Tofu extra-firm"
+    },
+    {
+      "type": "rte",
+      "name": "Edamame, shelled frozen",
+      "package": "12 oz",
+      "portion": "3/4 cup",
+      "macros": {
+        "P": 17,
+        "C": 14,
+        "F": 8,
+        "K": 200
+      },
+      "price": 3.29,
+      "aisle": "Frozen",
+      "tags": [
+        "vegetarian",
+        "asian",
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Edamame, shelled frozen"
+    },
+    {
+      "type": "rte",
+      "name": "Sardines in water",
+      "package": "4.4 oz can",
+      "portion": "1 can",
+      "macros": {
+        "P": 23,
+        "C": 0,
+        "F": 10,
+        "K": 190
+      },
+      "price": 1.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "mediterranean",
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Sardines in water"
+    },
+    {
+      "type": "rte",
+      "name": "Smoked mackerel fillet",
+      "package": "8 oz",
+      "portion": "3 oz",
+      "macros": {
+        "P": 18,
+        "C": 0,
+        "F": 12,
+        "K": 190
+      },
+      "price": 5.99,
+      "aisle": "Deli",
+      "tags": [
+        "mediterranean",
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Smoked mackerel fillet"
+    },
+    {
+      "type": "rte",
+      "name": "Canned chicken breast",
+      "package": "12.5 oz",
+      "portion": "3 oz",
+      "macros": {
+        "P": 20,
+        "C": 0,
+        "F": 2,
+        "K": 100
+      },
+      "price": 2.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Canned chicken breast"
+    },
+    {
+      "type": "rte",
+      "name": "Pre-cooked turkey breast slices",
+      "package": "1 lb",
+      "portion": "3 oz",
+      "macros": {
+        "P": 18,
+        "C": 1,
+        "F": 1,
+        "K": 85
+      },
+      "price": 6.49,
+      "aisle": "Deli",
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mixed"
+      ],
+      "insta_query": "Pre-cooked turkey breast slices"
+    },
+    {
+      "type": "rte",
+      "name": "Light salad dressing",
+      "package": "12 oz",
+      "portion": "2 tbsp",
+      "macros": {
+        "P": 0,
+        "C": 3,
+        "F": 1,
+        "K": 25
+      },
+      "price": 2.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Light salad dressing"
+    },
+    {
+      "type": "rte",
+      "name": "Protein pancake mix",
+      "package": "14 oz",
+      "portion": "2 pancakes",
+      "macros": {
+        "P": 16,
+        "C": 33,
+        "F": 2,
+        "K": 250
+      },
+      "price": 3.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Protein pancake mix"
+    },
+    {
+      "type": "rte",
+      "name": "Overnight oats high-protein cups",
+      "package": "1 cup",
+      "portion": "1 cup",
+      "macros": {
+        "P": 18,
+        "C": 30,
+        "F": 7,
+        "K": 290
+      },
+      "price": 2.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Overnight oats high-protein cups"
+    },
+    {
+      "type": "rte",
+      "name": "Rice cakes",
+      "package": "pack",
+      "portion": "2 cakes",
+      "macros": {
+        "P": 2,
+        "C": 14,
+        "F": 0,
+        "K": 70
+      },
+      "price": 2.19,
+      "aisle": "Center Aisle",
+      "tags": [
+        "low_carb?",
+        "Mixed"
+      ],
+      "insta_query": "Rice cakes"
+    },
+    {
+      "type": "rte",
+      "name": "Nut butter powder (PB2)",
+      "package": "6.5 oz",
+      "portion": "2 tbsp",
+      "macros": {
+        "P": 8,
+        "C": 5,
+        "F": 1.5,
+        "K": 60
+      },
+      "price": 4.49,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Nut butter powder (PB2)"
+    },
+    {
+      "type": "rte",
+      "name": "Turkey bacon",
+      "package": "12 oz",
+      "portion": "2 slices",
+      "macros": {
+        "P": 6,
+        "C": 0,
+        "F": 2,
+        "K": 60
+      },
+      "price": 3.99,
+      "aisle": "Meat/Seafood",
+      "tags": [
+        "low_carb",
+        "high_protein",
+        "Mixed"
+      ],
+      "insta_query": "Turkey bacon"
+    },
+    {
+      "type": "rte",
+      "name": "Caesar salad kit light",
+      "package": "1 kit",
+      "portion": "2 cups",
+      "macros": {
+        "P": 6,
+        "C": 12,
+        "F": 7,
+        "K": 150
+      },
+      "price": 4.99,
+      "aisle": "Produce",
+      "tags": [
+        "mediterranean",
+        "Mixed"
+      ],
+      "insta_query": "Caesar salad kit light"
+    },
+    {
+      "type": "rte",
+      "name": "Protein pasta (chickpea)",
+      "package": "8 oz",
+      "portion": "2 oz dry",
+      "macros": {
+        "P": 14,
+        "C": 32,
+        "F": 3,
+        "K": 210
+      },
+      "price": 2.99,
+      "aisle": "Center Aisle",
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ],
+      "insta_query": "Protein pasta (chickpea)"
+    },
+    {
+      "type": "rte",
+      "name": "Marinated tofu cubes, ready-to-eat",
+      "package": "8 oz",
+      "portion": "3 oz",
+      "macros": {
+        "P": 12,
+        "C": 4,
+        "F": 6,
+        "K": 120
+      },
+      "price": 3.49,
+      "aisle": "Deli",
+      "tags": [
+        "vegetarian",
+        "asian",
+        "Mixed"
+      ],
+      "insta_query": "Marinated tofu cubes, ready-to-eat"
+    }
+  ],
+  "recipes": [
+    {
+      "type": "recipe",
+      "title": "Turkey Taco Skillet",
+      "servings": 4,
+      "macros": {
+        "P": 35,
+        "C": 22,
+        "F": 12,
+        "K": 360
+      },
+      "price_per_serv": 3.0,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "1 lb 93% turkey",
+        "1 cup salsa",
+        "1 cup black beans",
+        "2 cups cauliflower rice",
+        "taco seasoning"
+      ],
+      "steps": [
+        "Brown turkey 5 min",
+        "Add seasoning+salsa",
+        "Stir in beans",
+        "Fold in cauliflower rice",
+        "Simmer 3 min"
+      ],
+      "gear": [
+        "stovetop",
+        "pan"
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "Mexican"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Greek Chicken Bowls",
+      "servings": 4,
+      "macros": {
+        "P": 38,
+        "C": 28,
+        "F": 10,
+        "K": 370
+      },
+      "price_per_serv": 3.5,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce",
+        "Dairy"
+      ],
+      "ingredients": [
+        "1 lb chicken breast",
+        "2 cups microwave rice",
+        "1 cup cucumber",
+        "1 cup tomatoes",
+        "light tzatziki"
+      ],
+      "steps": [
+        "Sear chicken 6 min",
+        "Microwave rice",
+        "Chop veg",
+        "Assemble bowls",
+        "Top tzatziki"
+      ],
+      "gear": [
+        "stovetop",
+        "microwave"
+      ],
+      "tags": [
+        "high_protein",
+        "mediterranean",
+        "Mediterranean"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Egg Roll in a Bowl",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 18,
+        "F": 12,
+        "K": 320
+      },
+      "price_per_serv": 2.8,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce"
+      ],
+      "ingredients": [
+        "1 lb lean turkey",
+        "1 bag coleslaw mix",
+        "soy/coconut aminos",
+        "ginger/garlic",
+        "green onions"
+      ],
+      "steps": [
+        "Brown turkey",
+        "Add aromatics",
+        "Stir coleslaw",
+        "Season",
+        "Simmer 3 min"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "asian",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Salmon + Veggie Sheet Pan",
+      "servings": 4,
+      "macros": {
+        "P": 34,
+        "C": 20,
+        "F": 14,
+        "K": 380
+      },
+      "price_per_serv": 4.2,
+      "aisles": [
+        "Frozen",
+        "Produce"
+      ],
+      "ingredients": [
+        "4 salmon fillets",
+        "broccoli florets",
+        "olive oil spray",
+        "lemon pepper",
+        "salt"
+      ],
+      "steps": [
+        "Heat oven 425F",
+        "Toss veg oil",
+        "Sheet pan veg 8 min",
+        "Add salmon 10 min",
+        "Finish lemon"
+      ],
+      "gear": [
+        "oven"
+      ],
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Shrimp Stir-fry",
+      "servings": 4,
+      "macros": {
+        "P": 30,
+        "C": 28,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 3.0,
+      "aisles": [
+        "Frozen",
+        "Produce",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "1 lb shrimp",
+        "frozen stir-fry veg",
+        "microwave rice",
+        "stir-fry sauce light",
+        "garlic"
+      ],
+      "steps": [
+        "Saut\u00e9 shrimp 3 min",
+        "Add veg 5 min",
+        "Microwave rice",
+        "Combine sauce",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop",
+        "microwave"
+      ],
+      "tags": [
+        "high_protein",
+        "asian",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Lentil Bolognese",
+      "servings": 4,
+      "macros": {
+        "P": 20,
+        "C": 42,
+        "F": 6,
+        "K": 330
+      },
+      "price_per_serv": 1.8,
+      "aisles": [
+        "Center Aisle",
+        "Produce"
+      ],
+      "ingredients": [
+        "1 pouch lentils",
+        "1 jar marinara light",
+        "onion/garlic",
+        "chickpea pasta",
+        "basil"
+      ],
+      "steps": [
+        "Boil pasta",
+        "Saut\u00e9 aromatics",
+        "Add marinara+lentils",
+        "Simmer",
+        "Combine"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "vegetarian",
+        "high_protein",
+        "Mediterranean"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Chicken Fried Rice (lite)",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 38,
+        "F": 8,
+        "K": 360
+      },
+      "price_per_serv": 2.4,
+      "aisles": [
+        "Frozen",
+        "Meat/Seafood"
+      ],
+      "ingredients": [
+        "pre-cooked chicken",
+        "frozen peas/carrots",
+        "microwave rice",
+        "egg whites",
+        "light soy"
+      ],
+      "steps": [
+        "Scramble egg whites",
+        "Stir chicken+veg",
+        "Add rice+soy",
+        "Stir-fry 3 min",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop",
+        "microwave"
+      ],
+      "tags": [
+        "high_protein",
+        "asian",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Tofu Veg Stir-fry",
+      "servings": 4,
+      "macros": {
+        "P": 24,
+        "C": 28,
+        "F": 10,
+        "K": 300
+      },
+      "price_per_serv": 2.0,
+      "aisles": [
+        "Deli",
+        "Frozen"
+      ],
+      "ingredients": [
+        "extra-firm tofu",
+        "stir-fry veg",
+        "microwave rice",
+        "ginger/garlic",
+        "light sauce"
+      ],
+      "steps": [
+        "Press tofu",
+        "Sear tofu",
+        "Add veg",
+        "Sauce",
+        "Serve over rice"
+      ],
+      "gear": [
+        "stovetop",
+        "microwave"
+      ],
+      "tags": [
+        "vegetarian",
+        "asian",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Beef & Green Bean Skillet",
+      "servings": 4,
+      "macros": {
+        "P": 34,
+        "C": 16,
+        "F": 12,
+        "K": 310
+      },
+      "price_per_serv": 3.6,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce"
+      ],
+      "ingredients": [
+        "lean ground beef",
+        "green beans",
+        "garlic",
+        "soy/coconut aminos",
+        "sesame"
+      ],
+      "steps": [
+        "Brown beef",
+        "Add beans",
+        "Season",
+        "Steam 3 min",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "low_carb",
+        "high_protein",
+        "Mixed"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Chickpea Tuna Salad",
+      "servings": 4,
+      "macros": {
+        "P": 26,
+        "C": 22,
+        "F": 8,
+        "K": 290
+      },
+      "price_per_serv": 2.2,
+      "aisles": [
+        "Center Aisle",
+        "Deli"
+      ],
+      "ingredients": [
+        "tuna cans",
+        "chickpeas",
+        "celery",
+        "light mayo/Greek yogurt",
+        "lemon"
+      ],
+      "steps": [
+        "Drain tuna",
+        "Mash chickpeas",
+        "Mix all",
+        "Season",
+        "Portion"
+      ],
+      "gear": [
+        "none"
+      ],
+      "tags": [
+        "mediterranean",
+        "high_protein",
+        "Mediterranean"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Turkey Chili (15\u2011min)",
+      "servings": 4,
+      "macros": {
+        "P": 34,
+        "C": 28,
+        "F": 8,
+        "K": 330
+      },
+      "price_per_serv": 2.5,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "kidney beans",
+        "chili spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown turkey",
+        "Add cans/spice",
+        "Simmer 10",
+        "Adjust salt",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Skillet Fajitas",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 24,
+        "F": 10,
+        "K": 340
+      },
+      "price_per_serv": 3.2,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce"
+      ],
+      "ingredients": [
+        "chicken strips",
+        "fajita peppers/onions",
+        "seasoning",
+        "lime",
+        "light tortillas"
+      ],
+      "steps": [
+        "Sear chicken",
+        "Add veg",
+        "Season",
+        "Warm tortillas",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "mexican",
+        "high_protein",
+        "Mexican"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Garlic Shrimp Zoodles",
+      "servings": 4,
+      "macros": {
+        "P": 28,
+        "C": 12,
+        "F": 10,
+        "K": 260
+      },
+      "price_per_serv": 3.4,
+      "aisles": [
+        "Frozen",
+        "Produce"
+      ],
+      "ingredients": [
+        "shrimp",
+        "zoodles",
+        "garlic",
+        "olive oil spray",
+        "parmesan light"
+      ],
+      "steps": [
+        "Saut\u00e9 garlic",
+        "Add shrimp",
+        "Add zoodles",
+        "Toss parm",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "low_carb",
+        "high_protein",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Egg White Veg Scramble",
+      "servings": 4,
+      "macros": {
+        "P": 22,
+        "C": 10,
+        "F": 6,
+        "K": 190
+      },
+      "price_per_serv": 1.5,
+      "aisles": [
+        "Dairy",
+        "Produce"
+      ],
+      "ingredients": [
+        "egg whites",
+        "spinach",
+        "peppers/onions",
+        "light cheese",
+        "salsa"
+      ],
+      "steps": [
+        "Saut\u00e9 veg",
+        "Add whites",
+        "Fold cheese",
+        "Top salsa",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "low_carb",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Sheet Pan Chicken & Broccoli",
+      "servings": 4,
+      "macros": {
+        "P": 36,
+        "C": 18,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.6,
+      "aisles": [
+        "Meat/Seafood",
+        "Produce"
+      ],
+      "ingredients": [
+        "chicken breast",
+        "broccoli",
+        "seasoning",
+        "olive oil spray",
+        "lemon"
+      ],
+      "steps": [
+        "Heat oven",
+        "Sheet chicken+veg",
+        "Roast 15",
+        "Finish lemon",
+        "Serve"
+      ],
+      "gear": [
+        "oven"
+      ],
+      "tags": [
+        "high_protein",
+        "gluten_free",
+        "Mixed"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Sardine Avocado Toast (lite)",
+      "servings": 4,
+      "macros": {
+        "P": 22,
+        "C": 24,
+        "F": 12,
+        "K": 300
+      },
+      "price_per_serv": 2.0,
+      "aisles": [
+        "Center Aisle",
+        "Produce",
+        "Bakery"
+      ],
+      "ingredients": [
+        "sardines",
+        "avocado",
+        "high-protein bread",
+        "lemon",
+        "pepper"
+      ],
+      "steps": [
+        "Toast bread",
+        "Mash avo",
+        "Top sardines",
+        "Lemon/pepper",
+        "Serve"
+      ],
+      "gear": [
+        "none"
+      ],
+      "tags": [
+        "mediterranean",
+        "high_protein",
+        "Mediterranean"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Tofu Peanut Noodles (light)",
+      "servings": 4,
+      "macros": {
+        "P": 24,
+        "C": 36,
+        "F": 10,
+        "K": 330
+      },
+      "price_per_serv": 2.2,
+      "aisles": [
+        "Deli",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "tofu",
+        "protein pasta",
+        "pb powder",
+        "soy",
+        "lime"
+      ],
+      "steps": [
+        "Boil pasta",
+        "Sear tofu",
+        "Make sauce",
+        "Combine",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "vegetarian",
+        "asian",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Chicken Caesar Wraps (light)",
+      "servings": 4,
+      "macros": {
+        "P": 30,
+        "C": 28,
+        "F": 9,
+        "K": 300
+      },
+      "price_per_serv": 2.8,
+      "aisles": [
+        "Deli",
+        "Bakery",
+        "Produce"
+      ],
+      "ingredients": [
+        "chicken strips",
+        "light tortillas",
+        "romaine",
+        "light caesar",
+        "parmesan"
+      ],
+      "steps": [
+        "Chop romaine",
+        "Warm tortillas",
+        "Fill chicken",
+        "Dress lightly",
+        "Wrap"
+      ],
+      "gear": [
+        "none"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Tuna Rice Bowls",
+      "servings": 4,
+      "macros": {
+        "P": 28,
+        "C": 38,
+        "F": 6,
+        "K": 330
+      },
+      "price_per_serv": 1.8,
+      "aisles": [
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "tuna",
+        "microwave rice",
+        "soy",
+        "kimchi",
+        "green onion"
+      ],
+      "steps": [
+        "Microwave rice",
+        "Mix tuna+soy",
+        "Top kimchi",
+        "Scallions",
+        "Serve"
+      ],
+      "gear": [
+        "microwave"
+      ],
+      "tags": [
+        "asian",
+        "high_protein",
+        "Asian-inspired"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Protein Pancake Scramble",
+      "servings": 4,
+      "macros": {
+        "P": 24,
+        "C": 34,
+        "F": 6,
+        "K": 300
+      },
+      "price_per_serv": 1.7,
+      "aisles": [
+        "Center Aisle",
+        "Dairy"
+      ],
+      "ingredients": [
+        "protein mix",
+        "egg whites",
+        "berries",
+        "light syrup",
+        "spray"
+      ],
+      "steps": [
+        "Mix batter",
+        "Scramble style",
+        "Fold berries",
+        "Plate",
+        "Syrup"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 21",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 22",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 23",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 24",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 25",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 26",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 27",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 28",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 29",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    },
+    {
+      "type": "recipe",
+      "title": "Quick Chili Variant 30",
+      "servings": 4,
+      "macros": {
+        "P": 32,
+        "C": 26,
+        "F": 8,
+        "K": 320
+      },
+      "price_per_serv": 2.3,
+      "aisles": [
+        "Meat/Seafood",
+        "Center Aisle"
+      ],
+      "ingredients": [
+        "lean turkey",
+        "canned tomatoes",
+        "beans",
+        "spice",
+        "onion"
+      ],
+      "steps": [
+        "Brown",
+        "Add",
+        "Simmer",
+        "Taste",
+        "Serve"
+      ],
+      "gear": [
+        "stovetop"
+      ],
+      "tags": [
+        "high_protein",
+        "American"
+      ]
+    }
+  ]
+}

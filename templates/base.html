@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ BRAND_NAME }} — {{ APP_NAME }}</title>
+    <link rel="icon" href="{{ FAVICON }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body class="min-h-screen text-slate-100">
+    <header class="sticky top-0 z-50 backdrop-blur bg-slate-900/70 border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-xl bg-orange-500 text-slate-900 font-extrabold grid place-items-center">A</div>
+          <div>
+            <div class="text-lg font-semibold">{{ BRAND_NAME }}</div>
+            <div class="text-xs text-slate-400">{{ APP_NAME }}</div>
+          </div>
+        </div>
+        <nav class="flex items-center gap-3">
+          <a href="/" class="btn-muted">Planner</a>
+          <a href="https://{{ request.host }}/healthz" class="btn-muted">Health</a>
+          <a href="{{ TERMS_URL }}" class="btn-muted" target="_blank" rel="noopener">Terms</a>
+        </nav>
+      </div>
+    </header>
+    <main class="max-w-6xl mx-auto px-4 py-8">
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="max-w-6xl mx-auto px-4 py-10 text-slate-400">
+      <div class="text-sm">© {{ now.year }} ActivBlaze. White‑label ready.</div>
+    </footer>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
